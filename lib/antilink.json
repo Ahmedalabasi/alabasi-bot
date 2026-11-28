@@ -1,0 +1,134 @@
+{
+  "120363424861502678@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363407835118286@g.us": {
+    "enabled": false,
+    "action": "delete"
+  },
+  "120363426780793231@g.us": {
+    "enabled": true,
+    "action": "warn"
+  },
+  "120363340817882448@g.us": {
+    "enabled": false,
+    "action": "delete"
+  },
+  "120363400850470083@g.us": {
+    "enabled": false,
+    "action": "delete"
+  },
+  "120363423289284188@g.us": {
+    "enabled": true,
+    "action": "warn"
+  },
+  "120363409157800827@g.us": {
+    "enabled": false,
+    "action": "warn"
+  },
+  "120363425343019590@g.us": {
+    "enabled": true,
+    "action": "warn"
+  },
+  "120363428072956790@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363427964560172@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363409886824710@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363427291463014@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363428890413721@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363409544639103@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363410227521287@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363426212738504@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363422278591643@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363426713968305@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363425274895875@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363425553912800@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363407695772360@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363322437295684@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363425821584447@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363410352761320@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363427924352148@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363408167909605@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363404641355963@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363428355396470@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363396879762345@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363427622792387@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363432277715072@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363413683068803@g.us": {
+    "enabled": true,
+    "action": "delete"
+  },
+  "120363431277811645@g.us": {
+    "enabled": true,
+    "action": "delete"
+  }
+}
